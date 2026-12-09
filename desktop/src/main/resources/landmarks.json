@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Петропавловская крепость",
+    "city": "Санкт-Петербург",
+    "kind": "Крепость",
+    "lat": 59.95,
+    "lon": 30.317,
+    "source": "https://ru.wikipedia.org/?curid=46"
+  },
+  {
+    "name": "Дворцовая площадь",
+    "city": "Санкт-Петербург",
+    "kind": "Площадь",
+    "lat": 59.93902778,
+    "lon": 30.31577778,
+    "source": "https://ru.wikipedia.org/?curid=49"
+  },
+  {
+    "name": "Большой театр",
+    "city": "Москва",
+    "kind": "Театр",
+    "lat": 55.76028,
+    "lon": 37.61861,
+    "source": "https://ru.wikipedia.org/?curid=6213"
+  },
+  {
+    "name": "Статуя Свободы",
+    "city": "Нью-Йорк",
+    "kind": "Памятник",
+    "lat": 40.68917,
+    "lon": -74.04444,
+    "source": "https://ru.wikipedia.org/?curid=16865"
+  },
+  {
+    "name": "Нижегородский кремль",
+    "city": "Нижний Новгород",
+    "kind": "Крепость",
+    "lat": 56.32833,
+    "lon": 44.0025,
+    "source": "https://ru.wikipedia.org/?curid=25641"
+  },
+  {
+    "name": "Эйфелева башня",
+    "city": "Париж",
+    "kind": "Башня",
+    "lat": 48.85806,
+    "lon": 2.29444,
+    "source": "https://ru.wikipedia.org/?curid=35533"
+  },
+  {
+    "name": "Храм Василия Блаженного",
+    "city": "Москва",
+    "kind": "Собор",
+    "lat": 55.752667,
+    "lon": 37.623222,
+    "source": "https://ru.wikipedia.org/?curid=54673"
+  },
+  {
+    "name": "Памятник Минину и Пожарскому",
+    "city": "Москва",
+    "kind": "Памятник",
+    "lat": 55.75278,
+    "lon": 37.6225,
+    "source": "https://ru.wikipedia.org/?curid=54814"
+  },
+  {
+    "name": "Тадж-Махал",
+    "city": "Агра",
+    "kind": "Мавзолей",
+    "lat": 27.1749306,
+    "lon": 78.0420972,
+    "source": "https://ru.wikipedia.org/?curid=74608"
+  },
+  {
+    "name": "Красная площадь",
+    "city": "Москва",
+    "kind": "Площадь",
+    "lat": 55.75416667,
+    "lon": 37.62,
+    "source": "https://ru.wikipedia.org/?curid=80393"
+  },
+  {
+    "name": "Пизанская башня",
+    "city": "Пиза",
+    "kind": "Башня",
+    "lat": 43.72301,
+    "lon": 10.396624,
+    "source": "https://ru.wikipedia.org/?curid=104842"
+  },
+  {
+    "name": "Казанский кремль",
+    "city": "Казань",
+    "kind": "Крепость",
+    "lat": 55.79861,
+    "lon": 49.10639,
+    "source": "https://ru.wikipedia.org/?curid=119678"
+  },
+  {
+    "name": "Медный всадник",
+    "city": "Санкт-Петербург",
+    "kind": "Памятник",
+    "lat": 59.93639,
+    "lon": 30.30222,
+    "source": "https://ru.wikipedia.org/?curid=124488"
+  },
+  {
+    "name": "Колизей",
+    "city": "Рим",
+    "kind": "Амфитеатр",
+    "lat": 41.8901694,
+    "lon": 12.4922694,
+    "source": "https://ru.wikipedia.org/?curid=153176"
+  },
+  {
+    "name": "Собор Святой Софии",
+    "city": "Стамбул",
+    "kind": "Архитектура",
+    "lat": 41.00861,
+    "lon": 28.98,
+    "source": "https://ru.wikipedia.org/?curid=164829"
+  },
+  {
+    "name": "Стоунхендж",
+    "city": "Уилтшир",
+    "kind": "Археологический памятник",
+    "lat": 51.178861,
+    "lon": -1.8264111,
+    "source": "https://ru.wikipedia.org/?curid=230057"
+  },
+  {
+    "name": "Бранденбургские ворота",
+    "city": "Берлин",
+    "kind": "Триумфальные ворота",
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "source": "https://ru.wikipedia.org/?curid=276991"
+  },
+  {
+    "name": "Сиднейский оперный театр",
+    "city": "Сидней",
+    "kind": "Театр",
+    "lat": -33.857058,
+    "lon": 151.214897,
+    "source": "https://ru.wikipedia.org/?curid=278788"
+  },
+  {
+    "name": "Биг-Бен",
+    "city": "Лондон",
+    "kind": "Башня",
+    "lat": 51.50083,
+    "lon": -0.12444,
+    "source": "https://ru.wikipedia.org/?curid=329717"
+  },
+  {
+    "name": "Саратовский мост",
+    "city": "Саратов — Энгельс",
+    "kind": "Мост",
+    "lat": 51.51722,
+    "lon": 46.07056,
+    "source": "https://ru.wikipedia.org/?curid=373801"
+  },
+  {
+    "name": "Кул-Шариф",
+    "city": "Казань",
+    "kind": "Мечеть",
+    "lat": 55.7983,
+    "lon": 49.1052,
+    "source": "https://ru.wikipedia.org/?curid=423027"
+  },
+  {
+    "name": "Статуя Христа-Искупителя",
+    "city": "Рио-де-Жанейро",
+    "kind": "Памятник",
+    "lat": -22.95278,
+    "lon": -43.209583,
+    "source": "https://ru.wikipedia.org/?curid=551146"
+  },
+  {
+    "name": "Площадь Святого Марка",
+    "city": "Венеция",
+    "kind": "Площадь",
+    "lat": 45.434,
+    "lon": 12.338,
+    "source": "https://ru.wikipedia.org/?curid=579426"
+  },
+  {
+    "name": "Саграда Фамилия",
+    "city": "Барселона",
+    "kind": "Базилика",
+    "lat": 41.40361,
+    "lon": 2.17444,
+    "source": "https://ru.wikipedia.org/?curid=619933"
+  },
+  {
+    "name": "Саратовская государственная консерватория имени Л. В. Собинова",
+    "city": "Саратов",
+    "kind": "Консерватория",
+    "lat": 51.52979722,
+    "lon": 46.03425833,
+    "source": "https://ru.wikipedia.org/?curid=1211257"
+  },
+  {
+    "name": "Саратовский художественный музей имени А. Н. Радищева",
+    "city": "Саратов",
+    "kind": "Музей",
+    "lat": 51.532194,
+    "lon": 46.03525,
+    "source": "https://ru.wikipedia.org/?curid=1329299"
+  },
+  {
+    "name": "Площадь Республики",
+    "city": "Ереван",
+    "kind": "Площадь",
+    "lat": 40.177525,
+    "lon": 44.51257222,
+    "source": "https://ru.wikipedia.org/?curid=2015635"
+  },
+  {
+    "name": "Собор Святого Вита",
+    "city": "Прага",
+    "kind": "Собор",
+    "lat": 50.09083,
+    "lon": 14.40083,
+    "source": "https://ru.wikipedia.org/?curid=2406825"
+  }
+]
